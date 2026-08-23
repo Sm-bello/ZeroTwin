@@ -27,32 +27,7 @@ Rather than streaming gigabytes of raw, tactically sensitive flight telemetry to
 
 ## 🏛️ System Architecture
 
-```
-┌──────────────────────────────────────────────────────────────────────────────────┐
-│                   LAYER 1: PHYSICAL SWARM & SENSOR TELEMETRY                      │
-│  UAV-1 (Lagos)     UAV-2 (Beijing)   UAV-3 (Shanghai)  UAV-4 (Tokyo)   UAV-5 (Seoul)│
-│  [Healthy Cruise]  [Rotor Imbal.]    [ESC Overheat]    [Bearing Wear]  [Battery Sag]│
-│  Tri-Axial Vib(g)  MOSFET Temp(°C)   Bus Voltage(V)    Acoustic Emission(dB) (10Hz) │
-└────────────────────────────────────────┬─────────────────────────────────────────┘
-                                          │ Local Edge Stream
-┌────────────────────────────────────────▼─────────────────────────────────────────┐
-│              LAYER 2: ONBOARD EDGE AI & CRYPTOGRAPHIC VERIFICATION                │
-│  1D-CNN Spatial Extraction ──► BiLSTM Temporal Recurrence ──► Fault Classifier    │
-│  Param Delta ΔW ──► SHA-256 Hash ──► Ed25519 Asymmetric Signature (Zero-Leakage)  │
-└────────────────────────────────────────┬─────────────────────────────────────────┘
-                                          │ gRPC (Port 8081) / Asynchronous DAG
-┌────────────────────────────────────────▼─────────────────────────────────────────┐
-│           LAYER 3: DECENTRALIZED FEDERATION & COMMS-GAP RECOVERY                  │
-│  Flower Aggregation Server (FedAvg) + Asynchronous DAG/IOTA Tangle Mesh Buffer     │
-│  • Electronic Warfare Blackout Resilience: Instantaneous Post-Jamming Recovery    │
-│  • Convergence Metrics Serialized to /results/federated_history.json              │
-└────────────────────────────────────────┬─────────────────────────────────────────┘
-                                          │ 500ms Asynchronous JSON Polling
-┌────────────────────────────────────────▼─────────────────────────────────────────┐
-│             LAYER 4: HIGH-SPEED FLASK COMMAND CENTER & TWIN HUB                   │
-│  Active Airspace Mesh • Dynamic Pulse Radar (5 Nodes) • Fleet Diagnostics (Port 5000)│
-└──────────────────────────────────────────────────────────────────────────────────┘
-```
+<img width="1024" height="1536" alt="ChatGPT Image Aug 23, 2026, 05_25_12 AM" src="https://github.com/user-attachments/assets/e0f54511-5d3c-4374-ae74-61028badc587" />
 
 ---
 
