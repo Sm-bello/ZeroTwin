@@ -6,7 +6,7 @@
 [![Status](https://img.shields.io/badge/Status-Operational-16a34a?style=for-the-badge)](https://penelope-inc.vercel.app)
 [![Lab](https://img.shields.io/badge/Laboratory-PHI_Lab-0284c7?style=for-the-badge)](https://penelope-inc.vercel.app)
 [![Enterprise](https://img.shields.io/badge/Enterprise-Penelope_Inc.-0f172a?style=for-the-badge)](https://penelope-inc.vercel.app)
-[![Dataset](https://img.shields.io/badge/HuggingFace-ZeroTwin--UAV--Synthetic-d97706?style=for-the-badge&logo=huggingface)](https://huggingface.co/datasets)
+[![Dataset](https://img.shields.io/badge/HuggingFace-ZeroTwin--UAV--Synthetic-d97706?style=for-the-badge&logo=huggingface)](https://huggingface.co/datasets/SM-Bello/ZeroTwin-UAV-Synthetic_Physics-Informed-Multi-UAV-Fault-Telemetry-Benchmark)
 [![License](https://img.shields.io/badge/License-CC_BY_4.0-black?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
 
 ═══════════════════════════════════════════════════════════════════════════════════════
